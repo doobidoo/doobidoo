@@ -4,6 +4,12 @@
 Enterprise Azure + AI Memory Systems + iOS Development  
 Shipping production systems used by 1.4k+ developers globally
 
+<p align="center">
+  <a href="https://pypi.org/project/mcp-memory-service/"><img src="https://img.shields.io/pypi/v/mcp-memory-service?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI version"></a>
+  <a href="https://hub.docker.com/r/doobidoo/mcp-memory-service"><img src="https://img.shields.io/docker/pulls/doobidoo/mcp-memory-service?style=for-the-badge&logo=docker&logoColor=white" alt="Docker pulls"></a>
+  <a href="https://github.com/doobidoo/mcp-memory-service"><img src="https://img.shields.io/github/stars/doobidoo/mcp-memory-service?style=for-the-badge&logo=github&logoColor=white" alt="GitHub stars"></a>
+</p>
+
 ---
 
 ## 🎯 Production Impact
@@ -11,6 +17,51 @@ Shipping production systems used by 1.4k+ developers globally
 Currently managing **40+ Azure environments** for Mercedes-Benz Bank, Helvetia, Bosch, and Vetter Pharma. Building AI infrastructure that eliminates context loss, reduces integration failures by 400x, and saves $2000+ monthly in API costs.
 
 **Recent shipped:** Multi-agent memory architecture, enterprise SAP integrations, iOS/watchOS AI apps with voice transcription and semantic search.
+
+## 🚀 Selected Work
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/doobidoo/mcp-memory-service">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://socialify.git.ci/doobidoo/mcp-memory-service/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Dark">
+          <source media="(prefers-color-scheme: light)" srcset="https://socialify.git.ci/doobidoo/mcp-memory-service/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Light">
+          <img src="https://socialify.git.ci/doobidoo/mcp-memory-service/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Dark" width="440" alt="MCP Memory Service">
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/doobidoo/MCP-Context-Provider">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://socialify.git.ci/doobidoo/MCP-Context-Provider/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Dark">
+          <source media="(prefers-color-scheme: light)" srcset="https://socialify.git.ci/doobidoo/MCP-Context-Provider/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Light">
+          <img src="https://socialify.git.ci/doobidoo/MCP-Context-Provider/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Dark" width="440" alt="MCP Context Provider">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/doobidoo/claude-memory-context">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://socialify.git.ci/doobidoo/claude-memory-context/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Dark">
+          <source media="(prefers-color-scheme: light)" srcset="https://socialify.git.ci/doobidoo/claude-memory-context/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Light">
+          <img src="https://socialify.git.ci/doobidoo/claude-memory-context/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Dark" width="440" alt="Claude Memory Context">
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/doobidoo/mcp-memory-dashboard">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://socialify.git.ci/doobidoo/mcp-memory-dashboard/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Dark">
+          <source media="(prefers-color-scheme: light)" srcset="https://socialify.git.ci/doobidoo/mcp-memory-dashboard/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Light">
+          <img src="https://socialify.git.ci/doobidoo/mcp-memory-dashboard/image?description=1&font=Inter&forks=1&language=1&name=1&owner=1&stargazers=1&theme=Dark" width="440" alt="MCP Memory Dashboard">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## 💡 Architecture & Tradeoffs
 
@@ -108,9 +159,11 @@ Building the bridge between **traditional enterprise infrastructure** and **mode
 
 ## 📫 Connect
 
-- 🌐 **Enterprise AI Blog:** [doobidoo.github.io](https://doobidoo.github.io)
-- 💼 **LinkedIn:** [Henry Krupp](https://linkedin.com/in/henry-krupp-a94a205/)  
-- 📧 **Email:** [5000709+doobidoo@users.noreply.github.com](mailto:5000709+doobidoo@users.noreply.github.com)
+<p>
+  <a href="https://doobidoo.github.io"><img src="https://img.shields.io/badge/Enterprise%20AI%20Blog-111111?style=for-the-badge&logo=githubpages&logoColor=white" alt="Enterprise AI Blog"></a>
+  <a href="https://linkedin.com/in/henry-krupp-a94a205/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:5000709+doobidoo@users.noreply.github.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
 
